@@ -1,0 +1,1462 @@
+{
+ "app": "flowboard",
+ "v": 1,
+ "name": "UTX-1 Anforderungen",
+ "objects": {
+  "u1raieu": {
+   "type": "text",
+   "x": 0,
+   "y": -260,
+   "w": 1400,
+   "h": 72.8,
+   "text": "# UTX-1 · Anforderungen",
+   "size": 56,
+   "color": "",
+   "id": "u1raieu"
+  },
+  "u24tutf": {
+   "type": "text",
+   "x": 0,
+   "y": -170,
+   "w": 1600,
+   "h": 31.200000000000003,
+   "text": "Universeller Werkzeugaufsatz für den Bambu Lab P3C / H3C · **primär Fräsen mit eigenem Mini-Motor** · Rust + qitech_framework",
+   "size": 24,
+   "color": "",
+   "id": "u24tutf"
+  },
+  "u38pp2b": {
+   "type": "shape",
+   "x": 2140,
+   "y": -270,
+   "w": 150,
+   "h": 56,
+   "shape": "pill",
+   "text": "MUSS",
+   "fill": "#ffb8c6",
+   "size": 20,
+   "id": "u38pp2b"
+  },
+  "u44zsx2": {
+   "type": "shape",
+   "x": 2310,
+   "y": -270,
+   "w": 150,
+   "h": 56,
+   "shape": "pill",
+   "text": "SOLL",
+   "fill": "#fff59d",
+   "size": 20,
+   "id": "u44zsx2"
+  },
+  "u5s6mvh": {
+   "type": "shape",
+   "x": 2480,
+   "y": -270,
+   "w": 150,
+   "h": 56,
+   "shape": "pill",
+   "text": "KANN",
+   "fill": "#b5ecd9",
+   "size": 20,
+   "id": "u5s6mvh"
+  },
+  "u6qpvi2": {
+   "type": "shape",
+   "x": 2650,
+   "y": -270,
+   "w": 150,
+   "h": 56,
+   "shape": "pill",
+   "text": "OFFEN",
+   "fill": "#ffffff",
+   "size": 20,
+   "id": "u6qpvi2"
+  },
+  "u7705n1": {
+   "type": "frame",
+   "x": 0,
+   "y": 0,
+   "w": 660,
+   "h": 370,
+   "title": "🎯 Ziel & Rahmen",
+   "fill": "#e7f1ff",
+   "id": "u7705n1"
+  },
+  "u840m4p": {
+   "type": "note",
+   "x": 30,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Ziel\nFräsaufsatz für den Bambu P3C / H3C\nDrucker fährt X/Y/Z\nUTX-1 steuert den eigenen Mini-Motor\nUmbaubar auf andere Werkzeuge",
+   "id": "u840m4p"
+  },
+  "u9e3uo7": {
+   "type": "note",
+   "x": 340,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Abgrenzung\nKein eigener Achsantrieb\nKein Ersatz für eine echte CNC\nMaterial: Holz, Kunststoff, PCB, Alu (leicht)",
+   "id": "u9e3uo7"
+  },
+  "uamw4l0": {
+   "type": "frame",
+   "x": 720,
+   "y": 0,
+   "w": 660,
+   "h": 660,
+   "title": "⚙️ Motor / Spindel",
+   "fill": "#ffe9ef",
+   "id": "uamw4l0"
+  },
+  "ubb0r1g": {
+   "type": "note",
+   "x": 750,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Drehzahl\n[ ] Soll- / Ist-Drehzahl (U/min)\n[ ] Max-Drehzahl begrenzen\n[ ] Sanfter Hochlauf (Rampe)\n[ ] Links- / Rechtslauf",
+   "id": "ubb0r1g"
+  },
+  "uchdb1j": {
+   "type": "note",
+   "x": 1060,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Elektrik\n[ ] Spannung (V) messen\n[ ] Strom (A) messen\n[ ] Leistung (W) berechnen\n[ ] PWM 0–100 %",
+   "id": "uchdb1j"
+  },
+  "udmyxph": {
+   "type": "note",
+   "x": 750,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Temperatur\n[ ] Motor-Temp (°C)\n[ ] Treiber-Temp (°C)\n[ ] Abschalten bei temp_max",
+   "id": "udmyxph"
+  },
+  "uenn1fo": {
+   "type": "note",
+   "x": 1060,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Last & Wartung\n[ ] Last % aus dem Strom\n[ ] Drehzahl unter Last halten (Regelung)\n[ ] Betriebsstunden zählen",
+   "id": "uenn1fo"
+  },
+  "ufnl57y": {
+   "type": "frame",
+   "x": 1440,
+   "y": 0,
+   "w": 660,
+   "h": 660,
+   "title": "🔩 Fräseinheit / Fräser",
+   "fill": "#fff0e6",
+   "id": "ufnl57y"
+  },
+  "uggoqas": {
+   "type": "note",
+   "x": 1470,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Werkzeugdaten\n[ ] Typ: Schaft, Kugel, V-Nut, Gravur, Bohrer\n[ ] Durchmesser (mm)\n[ ] Anzahl Schneiden\n[ ] Ausspannlänge",
+   "id": "uggoqas"
+  },
+  "uhl2zmo": {
+   "type": "note",
+   "x": 1780,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Spannung\n[ ] Spannzange (z. B. ER11)\n[ ] Rundlauf < 0,02 mm\n[ ] Fräserwechsel ohne Ausbau",
+   "id": "uhl2zmo"
+  },
+  "uibaic5": {
+   "type": "note",
+   "x": 1470,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Standzeit\n[ ] Fräszeit pro Fräser zählen\n[ ] Warnung bei Standzeit-Ende\n[ ] Fräser-Bibliothek speichern",
+   "id": "uibaic5"
+  },
+  "ujin2a5": {
+   "type": "note",
+   "x": 1780,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#b5ecd9",
+   "text": "# Werkzeuglänge\n[ ] Längenmessung per Taster\n[ ] Z-Offset automatisch",
+   "id": "ujin2a5"
+  },
+  "ukd5135": {
+   "type": "frame",
+   "x": 2160,
+   "y": 0,
+   "w": 660,
+   "h": 660,
+   "title": "📐 Fräsjob & Parameter",
+   "fill": "#fff9db",
+   "id": "ukd5135"
+  },
+  "ullaekx": {
+   "type": "note",
+   "x": 2190,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Parameter\n[ ] Vorschub (mm/min)\n[ ] Zustellung pro Durchgang\n[ ] Eintauchvorschub\n[ ] Gesamttiefe",
+   "id": "ullaekx"
+  },
+  "umles5c": {
+   "type": "note",
+   "x": 2500,
+   "y": 70,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Position\n[ ] X / Y / Z live anzeigen\n[ ] Werkstück-Nullpunkt setzen\n[ ] G-Code-Datei laden",
+   "id": "umles5c"
+  },
+  "unuefuq": {
+   "type": "note",
+   "x": 2190,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Rechner\n[ ] Spanlast = Vorschub / (U/min × Schneiden)\n[ ] Vorschläge je Material\n[ ] Warnung bei unpassenden Werten",
+   "id": "unuefuq"
+  },
+  "uofc0dx": {
+   "type": "note",
+   "x": 2500,
+   "y": 360,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Fortschritt\n[ ] Fortschritt %\n[ ] Restzeit\n[ ] Pause / Fortsetzen",
+   "id": "uofc0dx"
+  },
+  "uph53v0": {
+   "type": "frame",
+   "x": 0,
+   "y": 500,
+   "w": 660,
+   "h": 660,
+   "title": "🛑 Sicherheit",
+   "fill": "#ffe3e3",
+   "id": "uph53v0"
+  },
+  "uqcjie1": {
+   "type": "note",
+   "x": 30,
+   "y": 570,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Not-Aus\n[ ] Not-Aus-Taster (Hardware)\n[ ] Spindel steht in < 1 s\n[ ] Drucker-Job wird pausiert",
+   "id": "uqcjie1"
+  },
+  "ur2ewoh": {
+   "type": "note",
+   "x": 340,
+   "y": 570,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Überwachung\n[ ] Strom-Spitze (Fräser klemmt) → Stopp\n[ ] Übertemperatur → Stopp\n[ ] Drehzahl bricht ein → Stopp",
+   "id": "ur2ewoh"
+  },
+  "us38tdm": {
+   "type": "note",
+   "x": 30,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Freigaben\n[ ] Spindel nur mit erkanntem Werkzeug\n[ ] Kein Start ohne Nullpunkt\n[ ] Watchdog: Verbindung weg → Stopp",
+   "id": "us38tdm"
+  },
+  "utlo6tq": {
+   "type": "note",
+   "x": 340,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Schutz\n[ ] Absaugung an / aus erkennen\n[ ] Spanschutz\n[ ] Fehlercode-Liste",
+   "id": "utlo6tq"
+  },
+  "uug0get": {
+   "type": "frame",
+   "x": 720,
+   "y": 790,
+   "w": 660,
+   "h": 660,
+   "title": "🔄 Universell / Werkzeugwechsel",
+   "fill": "#f3ebff",
+   "id": "uug0get"
+  },
+  "uvec86p": {
+   "type": "note",
+   "x": 750,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Modular\n[ ] enum Werkzeug { Fraese, Laser, Stift, Messer, Leer }\n[ ] Ein Struct pro Werkzeug\n[ ] Gemeinsamer Trait",
+   "id": "uvec86p"
+  },
+  "uwg3u48": {
+   "type": "note",
+   "x": 1060,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Schnellwechsel\n[ ] Eine Halterung für alle Module\n[ ] Werkzeug-Erkennung (ID-Pin / Widerstand)\n[ ] Parameter je Werkzeug laden",
+   "id": "uwg3u48"
+  },
+  "uxer002": {
+   "type": "note",
+   "x": 750,
+   "y": 1150,
+   "w": 290,
+   "h": 270,
+   "color": "#b5ecd9",
+   "text": "# Weitere Module\n[ ] Laser (Leistung, Frequenz)\n[ ] Stift / Plotter\n[ ] Schneidemesser\n[ ] Messtaster",
+   "id": "uxer002"
+  },
+  "uyk36qf": {
+   "type": "frame",
+   "x": 1440,
+   "y": 790,
+   "w": 660,
+   "h": 660,
+   "title": "🔧 Mechanik",
+   "fill": "#f1f3f5",
+   "id": "uyk36qf"
+  },
+  "uz8riyz": {
+   "type": "note",
+   "x": 1470,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Montage am P3C\n[ ] Halterung am Toolhead\n[ ] Kalibrierung des Druckers nicht stören\n[ ] So leicht wie möglich",
+   "id": "uz8riyz"
+  },
+  "u10ofyj3": {
+   "type": "note",
+   "x": 1780,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Steifigkeit\n[ ] Kein Schwingen beim Fräsen\n[ ] Werkstück-Spannung aufs Bett\n[ ] Opferplatte",
+   "id": "u10ofyj3"
+  },
+  "u11hpbf6": {
+   "type": "note",
+   "x": 1470,
+   "y": 1150,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Späne & Kabel\n[ ] Absaugadapter\n[ ] Kabelführung ohne Zug\n[ ] Späne weg von der Druckermechanik",
+   "id": "u11hpbf6"
+  },
+  "u127uvl9": {
+   "type": "frame",
+   "x": 2160,
+   "y": 790,
+   "w": 660,
+   "h": 660,
+   "title": "⚡ Elektronik",
+   "fill": "#e6fcf5",
+   "id": "u127uvl9"
+  },
+  "u13pjvg0": {
+   "type": "note",
+   "x": 2190,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Antrieb\n[ ] Motortreiber (BLDC-ESC oder DC + MOSFET)\n[ ] Eigenes Netzteil\n[ ] Getrennt von der Drucker-Elektronik",
+   "id": "u13pjvg0"
+  },
+  "u14lepxl": {
+   "type": "note",
+   "x": 2500,
+   "y": 860,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Sensoren\n[ ] Strommessung (Shunt)\n[ ] NTC an Motor & Treiber\n[ ] Drehzahl (Hall / Tacho)",
+   "id": "u14lepxl"
+  },
+  "u150xnk0": {
+   "type": "note",
+   "x": 2190,
+   "y": 1150,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Steuerung\n[ ] Mikrocontroller für Echtzeit\n[ ] Verbindung zum PC (USB / Modbus)\n[ ] Status-LED",
+   "id": "u150xnk0"
+  },
+  "u16kxahb": {
+   "type": "frame",
+   "x": 0,
+   "y": 1290,
+   "w": 660,
+   "h": 660,
+   "title": "💻 Software (Rust)",
+   "fill": "#e7f1ff",
+   "id": "u16kxahb"
+  },
+  "u17v2n1t": {
+   "type": "note",
+   "x": 30,
+   "y": 1360,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Architektur\n[ ] #[derive(Machine)] struct Utx\n[ ] impl Machine → act() alle 100 ms\n[ ] impl MachineBuild → build()",
+   "id": "u17v2n1t"
+  },
+  "u18obsrc": {
+   "type": "note",
+   "x": 340,
+   "y": 1360,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Module\n[ ] motor.rs\n[ ] fraeser.rs\n[ ] job.rs\n[ ] sicherheit.rs\n[ ] werkzeug/ (mod.rs, laser.rs …)",
+   "id": "u18obsrc"
+  },
+  "u192h3cb": {
+   "type": "note",
+   "x": 30,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# TUI\n[ ] Live-Werte (Measurement)\n[ ] Einstellungen (ConfigProperty)\n[ ] Status (StateProperty)\n[ ] Warnungen gut sichtbar",
+   "id": "u192h3cb"
+  },
+  "u1ahpmos": {
+   "type": "note",
+   "x": 340,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#b5ecd9",
+   "text": "# Extras\n[ ] Log-Datei\n[ ] Presets je Material\n[ ] Simulation ohne Hardware",
+   "id": "u1ahpmos"
+  },
+  "u1bwaj5m": {
+   "type": "frame",
+   "x": 720,
+   "y": 1580,
+   "w": 660,
+   "h": 370,
+   "title": "🖨️ Anbindung an den P3C",
+   "fill": "#fff9db",
+   "id": "u1bwaj5m"
+  },
+  "u1cdm2c4": {
+   "type": "note",
+   "x": 750,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#ffb8c6",
+   "text": "# Kommunikation\n[ ] MQTT im LAN-Modus (Access-Code)\n[ ] Drucker-Status lesen\n[ ] Pause / Stopp senden",
+   "id": "u1cdm2c4"
+  },
+  "u1dcu8kn": {
+   "type": "note",
+   "x": 1060,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#fff59d",
+   "text": "# Synchronisation\n[ ] Spindel läuft vor der ersten Fräsbewegung\n[ ] G-Code M3 / M5 = Spindel an / aus\n[ ] Heizungen aus beim Fräsen",
+   "id": "u1dcu8kn"
+  },
+  "u1eeef4g": {
+   "type": "frame",
+   "x": 1440,
+   "y": 1580,
+   "w": 660,
+   "h": 660,
+   "title": "❓ Offene Fragen",
+   "fill": "#f8f9fa",
+   "id": "u1eeef4g"
+  },
+  "u1fen7x4": {
+   "type": "note",
+   "x": 1470,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#ffffff",
+   "text": "# Motor?\nWelcher Motor genau?\nSpannung, max. U/min, Gewicht",
+   "id": "u1fen7x4"
+  },
+  "u1gcp3zu": {
+   "type": "note",
+   "x": 1780,
+   "y": 1650,
+   "w": 290,
+   "h": 270,
+   "color": "#ffffff",
+   "text": "# Ansteuerung?\nÜber einen Drucker-Port oder komplett eigene Elektronik?",
+   "id": "u1gcp3zu"
+  },
+  "u1hv9f5n": {
+   "type": "note",
+   "x": 1470,
+   "y": 1940,
+   "w": 290,
+   "h": 270,
+   "color": "#ffffff",
+   "text": "# Material?\nWas soll wirklich gefräst werden?\nBestimmt Leistung & Steifigkeit",
+   "id": "u1hv9f5n"
+  },
+  "u1ix2vnt": {
+   "type": "note",
+   "x": 1780,
+   "y": 1940,
+   "w": 290,
+   "h": 270,
+   "color": "#ffffff",
+   "text": "# Montage?\nWie ans P3C ohne den Drucker umzubauen?",
+   "id": "u1ix2vnt"
+  },
+  "u1jkmcb8": {
+   "type": "frame",
+   "x": 0,
+   "y": 2410,
+   "w": 2820,
+   "h": 760,
+   "title": "🔀 Ablauf eines Fräsjobs",
+   "fill": "#ffffff",
+   "id": "u1jkmcb8"
+  },
+  "u1kz9gnb": {
+   "type": "shape",
+   "x": 60,
+   "y": 2550,
+   "w": 270,
+   "h": 120,
+   "shape": "pill",
+   "text": "Start",
+   "fill": "#b5ecd9",
+   "size": 24,
+   "id": "u1kz9gnb"
+  },
+  "u1l8jpe1": {
+   "type": "shape",
+   "x": 420,
+   "y": 2530,
+   "w": 270,
+   "h": 160,
+   "shape": "diamond",
+   "text": "Werkzeug erkannt?",
+   "fill": "#fff59d",
+   "size": 22,
+   "id": "u1l8jpe1"
+  },
+  "u1majmn0": {
+   "type": "shape",
+   "x": 780,
+   "y": 2550,
+   "w": 270,
+   "h": 120,
+   "shape": "rect",
+   "text": "Nullpunkt setzen",
+   "fill": "#ffffff",
+   "size": 22,
+   "id": "u1majmn0"
+  },
+  "u1n088db": {
+   "type": "shape",
+   "x": 1140,
+   "y": 2550,
+   "w": 270,
+   "h": 120,
+   "shape": "rect",
+   "text": "Spindel hochlaufen (Rampe)",
+   "fill": "#ffffff",
+   "size": 22,
+   "id": "u1n088db"
+  },
+  "u1odhul7": {
+   "type": "shape",
+   "x": 1500,
+   "y": 2550,
+   "w": 270,
+   "h": 120,
+   "shape": "rect",
+   "text": "Fräsen + Strom / Temp überwachen",
+   "fill": "#ffffff",
+   "size": 22,
+   "id": "u1odhul7"
+  },
+  "u1pdwxcn": {
+   "type": "shape",
+   "x": 1860,
+   "y": 2530,
+   "w": 270,
+   "h": 160,
+   "shape": "diamond",
+   "text": "Grenzwert über­schritten?",
+   "fill": "#fff59d",
+   "size": 22,
+   "id": "u1pdwxcn"
+  },
+  "u1qul7in": {
+   "type": "shape",
+   "x": 1500,
+   "y": 2870,
+   "w": 270,
+   "h": 160,
+   "shape": "diamond",
+   "text": "Job fertig?",
+   "fill": "#fff59d",
+   "size": 22,
+   "id": "u1qul7in"
+  },
+  "u1ra6rri": {
+   "type": "shape",
+   "x": 2220,
+   "y": 2890,
+   "w": 270,
+   "h": 120,
+   "shape": "pill",
+   "text": "Spindel aus · Fertig",
+   "fill": "#b5ecd9",
+   "size": 22,
+   "id": "u1ra6rri"
+  },
+  "u1su52fj": {
+   "type": "shape",
+   "x": 420,
+   "y": 2890,
+   "w": 270,
+   "h": 120,
+   "shape": "round",
+   "text": "Fehler anzeigen",
+   "fill": "#ffb8c6",
+   "size": 22,
+   "id": "u1su52fj"
+  },
+  "u1tm8hwn": {
+   "type": "shape",
+   "x": 2220,
+   "y": 2550,
+   "w": 270,
+   "h": 120,
+   "shape": "round",
+   "text": "NOT-STOPP + Drucker pausieren",
+   "fill": "#ffb8c6",
+   "size": 22,
+   "id": "u1tm8hwn"
+  },
+  "u1uirq5f": {
+   "type": "link",
+   "from": {
+    "id": "u1kz9gnb"
+   },
+   "to": {
+    "id": "u1l8jpe1"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "",
+   "id": "u1uirq5f"
+  },
+  "u1vwyt7z": {
+   "type": "link",
+   "from": {
+    "id": "u1l8jpe1"
+   },
+   "to": {
+    "id": "u1majmn0"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Ja",
+   "id": "u1vwyt7z"
+  },
+  "u1wajkxh": {
+   "type": "link",
+   "from": {
+    "id": "u1l8jpe1"
+   },
+   "to": {
+    "id": "u1su52fj"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Nein",
+   "id": "u1wajkxh"
+  },
+  "u1xn3g6k": {
+   "type": "link",
+   "from": {
+    "id": "u1majmn0"
+   },
+   "to": {
+    "id": "u1n088db"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "",
+   "id": "u1xn3g6k"
+  },
+  "u1yg7l9k": {
+   "type": "link",
+   "from": {
+    "id": "u1n088db"
+   },
+   "to": {
+    "id": "u1odhul7"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "",
+   "id": "u1yg7l9k"
+  },
+  "u1zcvsqg": {
+   "type": "link",
+   "from": {
+    "id": "u1odhul7"
+   },
+   "to": {
+    "id": "u1pdwxcn"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "",
+   "id": "u1zcvsqg"
+  },
+  "u207ojbg": {
+   "type": "link",
+   "from": {
+    "id": "u1pdwxcn"
+   },
+   "to": {
+    "id": "u1tm8hwn"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Ja",
+   "id": "u207ojbg"
+  },
+  "u21gvlpy": {
+   "type": "link",
+   "from": {
+    "id": "u1pdwxcn"
+   },
+   "to": {
+    "id": "u1qul7in"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Nein",
+   "id": "u21gvlpy"
+  },
+  "u220dht6": {
+   "type": "link",
+   "from": {
+    "id": "u1qul7in"
+   },
+   "to": {
+    "id": "u1ra6rri"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Ja",
+   "id": "u220dht6"
+  },
+  "u23di9qm": {
+   "type": "link",
+   "from": {
+    "id": "u1qul7in"
+   },
+   "to": {
+    "id": "u1odhul7"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "Nein",
+   "id": "u23di9qm"
+  },
+  "u24omtcf": {
+   "type": "frame",
+   "x": 0,
+   "y": 3300,
+   "w": 1900,
+   "h": 1040,
+   "title": "🦀 Rust-Implementierung · alle impl",
+   "fill": "#fff4e6",
+   "id": "u24omtcf"
+  },
+  "u25mzphr": {
+   "type": "note",
+   "x": 30,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# struct Utx\n[ ] modus: WerkzeugTyp\n[ ] motor: Motor\n[ ] fraeser: Fraeser\n[ ] job: Job\n[ ] sicherheit: Sicherheit",
+   "id": "u25mzphr"
+  },
+  "u26rzk4x": {
+   "type": "note",
+   "x": 340,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Utx\n[ ] fn new() -> Self\n[ ] fn werkzeug_wechseln(&mut self, w)\n[ ] fn not_stopp(&mut self)\n[ ] fn status(&self) -> Status",
+   "id": "u26rzk4x"
+  },
+  "u278hwbt": {
+   "type": "note",
+   "x": 650,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Machine for Utx\n[ ] act: Sensoren lesen\n[ ] act: sicherheit.pruefen()\n[ ] act: motor.regeln(dt)\n[ ] act: job.weiter(dt)",
+   "id": "u278hwbt"
+  },
+  "u28bl59h": {
+   "type": "note",
+   "x": 960,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl MachineBuild for Utx\n[ ] #[machine_build(Utx)]\n[ ] Measurements anlegen\n[ ] ConfigProperties anlegen\n[ ] Ok(Self { … })",
+   "id": "u28bl59h"
+  },
+  "u294ljdf": {
+   "type": "note",
+   "x": 1270,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Motor\n[ ] fn new(max_rpm) -> Self\n[ ] fn starten(&mut self, rpm)\n[ ] fn stoppen(&mut self)\n[ ] fn regeln(&mut self, dt) · Rampe\n[ ] fn leistung(&self) -> f32",
+   "id": "u294ljdf"
+  },
+  "u2azd71z": {
+   "type": "note",
+   "x": 1580,
+   "y": 3370,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Motor · Schutz\n[ ] fn last(&self) -> u8\n[ ] fn ueberlastet(&self) -> bool\n[ ] fn ueberhitzt(&self) -> bool\n[ ] fn laufzeit_add(&mut self, dt)",
+   "id": "u2azd71z"
+  },
+  "u2bbq9kj": {
+   "type": "note",
+   "x": 30,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Fraeser\n[ ] fn new(typ, d, schneiden) -> Self\n[ ] fn spanlast(&self, vorschub, rpm) -> f32\n[ ] fn standzeit_add(&mut self, dt)\n[ ] fn verschlissen(&self) -> bool",
+   "id": "u2bbq9kj"
+  },
+  "u2cx01v2": {
+   "type": "note",
+   "x": 340,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Job\n[ ] fn laden(&mut self, datei)\n[ ] fn nullpunkt_setzen(&mut self, pos)\n[ ] fn pause / fortsetzen\n[ ] fn fortschritt(&self) -> u8\n[ ] fn restzeit(&self) -> Duration",
+   "id": "u2cx01v2"
+  },
+  "u2dwyupq": {
+   "type": "note",
+   "x": 650,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# impl Sicherheit\n[ ] fn pruefen(&mut self, &Motor) -> Result<(), Fehler>\n[ ] fn not_aus_aktiv(&self) -> bool\n[ ] fn freigabe(&self) -> bool\n[ ] fn watchdog_reset(&mut self)",
+   "id": "u2dwyupq"
+  },
+  "u2eiuo85": {
+   "type": "note",
+   "x": 960,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# trait Werkzeug\n[ ] fn name(&self) -> &str\n[ ] fn drehzahl / strom / temp (Getter)\n[ ] fn aktivieren(&mut self)\n[ ] fn deaktivieren(&mut self)\n[ ] fn act(&mut self, dt)\n[ ] fn sicher(&self) -> bool",
+   "id": "u2eiuo85"
+  },
+  "u2fhy3p8": {
+   "type": "note",
+   "x": 1270,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#fff59d",
+   "text": "# impl Werkzeug for …\n[ ] impl Werkzeug for Fraese\n[ ] impl Werkzeug for Laser\n[ ] impl Werkzeug for Stift\n[ ] impl Werkzeug for Messer",
+   "id": "u2fhy3p8"
+  },
+  "u2g7qko5": {
+   "type": "note",
+   "x": 1580,
+   "y": 3690,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# enums\n[ ] enum WerkzeugTyp\n[ ] enum Status { Idle, Laeuft, Pause, Fertig, Fehler }\n[ ] enum Richtung { Rechts, Links }\n[ ] enum FraeserTyp",
+   "id": "u2g7qko5"
+  },
+  "u2hd3pyy": {
+   "type": "note",
+   "x": 30,
+   "y": 4010,
+   "w": 290,
+   "h": 300,
+   "color": "#ffb8c6",
+   "text": "# Fehler\n[ ] enum Fehler { Ueberlast, Uebertemp, NotAus, KeinWerkzeug, Verbindung }\n[ ] impl Display for Fehler\n[ ] Result<T, Fehler> statt panic",
+   "id": "u2hd3pyy"
+  },
+  "u2i3llq4": {
+   "type": "note",
+   "x": 340,
+   "y": 4010,
+   "w": 290,
+   "h": 300,
+   "color": "#fff59d",
+   "text": "# derive & Default\n[ ] #[derive(Debug, Clone)]\n[ ] impl Default for Motor, Job …\n[ ] impl Display für die TUI",
+   "id": "u2i3llq4"
+  },
+  "u2jom8gf": {
+   "type": "note",
+   "x": 650,
+   "y": 4010,
+   "w": 290,
+   "h": 300,
+   "color": "#fff59d",
+   "text": "# impl P3c\n[ ] struct P3c (MQTT-Client)\n[ ] fn status(&self) -> DruckerStatus\n[ ] fn pause(&self)\n[ ] fn stopp(&self)",
+   "id": "u2jom8gf"
+  },
+  "u2klqwx1": {
+   "type": "note",
+   "x": 960,
+   "y": 4010,
+   "w": 290,
+   "h": 300,
+   "color": "#fff59d",
+   "text": "# Dateien\n[ ] main.rs · mod + Runtime\n[ ] utx.rs · motor.rs · fraeser.rs\n[ ] job.rs · sicherheit.rs · fehler.rs\n[ ] p3c.rs\n[ ] werkzeug/mod.rs + je Modul",
+   "id": "u2klqwx1"
+  },
+  "u2lx1kv0": {
+   "type": "note",
+   "x": 1270,
+   "y": 4010,
+   "w": 290,
+   "h": 300,
+   "color": "#b5ecd9",
+   "text": "# Tests\n[ ] #[cfg(test)] mod tests\n[ ] Spanlast richtig berechnet\n[ ] Überlast stoppt Motor\n[ ] Rampe erreicht Solldrehzahl",
+   "id": "u2lx1kv0"
+  },
+  "u2m7ntfm": {
+   "type": "frame",
+   "x": 1960,
+   "y": 3300,
+   "w": 860,
+   "h": 1040,
+   "title": "🧱 Struktur",
+   "fill": "#ffffff",
+   "id": "u2m7ntfm"
+  },
+  "u2n1wut0": {
+   "type": "shape",
+   "x": 2280,
+   "y": 3400,
+   "w": 220,
+   "h": 80,
+   "shape": "round",
+   "text": "struct Utx",
+   "fill": "#5b6cff",
+   "size": 22,
+   "id": "u2n1wut0"
+  },
+  "u2o88h8r": {
+   "type": "shape",
+   "x": 1990,
+   "y": 3400,
+   "w": 170,
+   "h": 80,
+   "shape": "pill",
+   "text": "impl Machine",
+   "fill": "#e3c4ff",
+   "size": 18,
+   "id": "u2o88h8r"
+  },
+  "u2pcaey5": {
+   "type": "shape",
+   "x": 2620,
+   "y": 3400,
+   "w": 170,
+   "h": 80,
+   "shape": "pill",
+   "text": "impl MachineBuild",
+   "fill": "#e3c4ff",
+   "size": 18,
+   "id": "u2pcaey5"
+  },
+  "u2qyv5hm": {
+   "type": "shape",
+   "x": 1980,
+   "y": 3590,
+   "w": 148,
+   "h": 70,
+   "shape": "rect",
+   "text": "Motor",
+   "fill": "#ffffff",
+   "size": 18,
+   "id": "u2qyv5hm"
+  },
+  "u2rsvq3a": {
+   "type": "shape",
+   "x": 2144,
+   "y": 3590,
+   "w": 148,
+   "h": 70,
+   "shape": "rect",
+   "text": "Fraeser",
+   "fill": "#ffffff",
+   "size": 18,
+   "id": "u2rsvq3a"
+  },
+  "u2s0yfxz": {
+   "type": "shape",
+   "x": 2472,
+   "y": 3590,
+   "w": 148,
+   "h": 70,
+   "shape": "rect",
+   "text": "Job",
+   "fill": "#ffffff",
+   "size": 18,
+   "id": "u2s0yfxz"
+  },
+  "u2teegxe": {
+   "type": "shape",
+   "x": 2636,
+   "y": 3590,
+   "w": 148,
+   "h": 70,
+   "shape": "rect",
+   "text": "Sicherheit",
+   "fill": "#ffffff",
+   "size": 18,
+   "id": "u2teegxe"
+  },
+  "u2ukn316": {
+   "type": "shape",
+   "x": 2280,
+   "y": 3750,
+   "w": 220,
+   "h": 80,
+   "shape": "hex",
+   "text": "trait Werkzeug",
+   "fill": "#fff59d",
+   "size": 20,
+   "id": "u2ukn316"
+  },
+  "u2vz1498": {
+   "type": "shape",
+   "x": 1980,
+   "y": 3940,
+   "w": 189,
+   "h": 70,
+   "shape": "round",
+   "text": "Fraese",
+   "fill": "#b5ecd9",
+   "size": 18,
+   "id": "u2vz1498"
+  },
+  "u2wjsbas": {
+   "type": "shape",
+   "x": 2185,
+   "y": 3940,
+   "w": 189,
+   "h": 70,
+   "shape": "round",
+   "text": "Laser",
+   "fill": "#b5ecd9",
+   "size": 18,
+   "id": "u2wjsbas"
+  },
+  "u2xbeaud": {
+   "type": "shape",
+   "x": 2390,
+   "y": 3940,
+   "w": 189,
+   "h": 70,
+   "shape": "round",
+   "text": "Stift",
+   "fill": "#b5ecd9",
+   "size": 18,
+   "id": "u2xbeaud"
+  },
+  "u2yw4p8m": {
+   "type": "shape",
+   "x": 2595,
+   "y": 3940,
+   "w": 189,
+   "h": 70,
+   "shape": "round",
+   "text": "Messer",
+   "fill": "#b5ecd9",
+   "size": 18,
+   "id": "u2yw4p8m"
+  },
+  "u2zw2hym": {
+   "type": "shape",
+   "x": 2636,
+   "y": 3755,
+   "w": 148,
+   "h": 70,
+   "shape": "rect",
+   "text": "enum Fehler",
+   "fill": "#ffb8c6",
+   "size": 18,
+   "id": "u2zw2hym"
+  },
+  "u30wricw": {
+   "type": "link",
+   "from": {
+    "id": "u2o88h8r"
+   },
+   "to": {
+    "id": "u2n1wut0"
+   },
+   "style": "straight",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "für",
+   "id": "u30wricw"
+  },
+  "u319dqry": {
+   "type": "link",
+   "from": {
+    "id": "u2pcaey5"
+   },
+   "to": {
+    "id": "u2n1wut0"
+   },
+   "style": "straight",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "für",
+   "id": "u319dqry"
+  },
+  "u326y3wp": {
+   "type": "link",
+   "from": {
+    "id": "u2n1wut0"
+   },
+   "to": {
+    "id": "u2qyv5hm"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "hat",
+   "id": "u326y3wp"
+  },
+  "u33m245k": {
+   "type": "link",
+   "from": {
+    "id": "u2n1wut0"
+   },
+   "to": {
+    "id": "u2rsvq3a"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "hat",
+   "id": "u33m245k"
+  },
+  "u34dnazw": {
+   "type": "link",
+   "from": {
+    "id": "u2n1wut0"
+   },
+   "to": {
+    "id": "u2s0yfxz"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "hat",
+   "id": "u34dnazw"
+  },
+  "u35uzw15": {
+   "type": "link",
+   "from": {
+    "id": "u2n1wut0"
+   },
+   "to": {
+    "id": "u2teegxe"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "hat",
+   "id": "u35uzw15"
+  },
+  "u36anc64": {
+   "type": "link",
+   "from": {
+    "id": "u2n1wut0"
+   },
+   "to": {
+    "id": "u2ukn316"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "modus",
+   "id": "u36anc64"
+  },
+  "u37siuyg": {
+   "type": "link",
+   "from": {
+    "id": "u2vz1498"
+   },
+   "to": {
+    "id": "u2ukn316"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "impl",
+   "id": "u37siuyg"
+  },
+  "u38dtz7o": {
+   "type": "link",
+   "from": {
+    "id": "u2wjsbas"
+   },
+   "to": {
+    "id": "u2ukn316"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "impl",
+   "id": "u38dtz7o"
+  },
+  "u3989em8": {
+   "type": "link",
+   "from": {
+    "id": "u2xbeaud"
+   },
+   "to": {
+    "id": "u2ukn316"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "impl",
+   "id": "u3989em8"
+  },
+  "u3akkqxq": {
+   "type": "link",
+   "from": {
+    "id": "u2yw4p8m"
+   },
+   "to": {
+    "id": "u2ukn316"
+   },
+   "style": "elbow",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "impl",
+   "id": "u3akkqxq"
+  },
+  "u3bducs0": {
+   "type": "link",
+   "from": {
+    "id": "u2teegxe"
+   },
+   "to": {
+    "id": "u2zw2hym"
+   },
+   "style": "straight",
+   "color": "#868e96",
+   "arrow": "end",
+   "label": "liefert",
+   "id": "u3bducs0"
+  }
+ },
+ "order": [
+  "u1raieu",
+  "u24tutf",
+  "u38pp2b",
+  "u44zsx2",
+  "u5s6mvh",
+  "u6qpvi2",
+  "u7705n1",
+  "u840m4p",
+  "u9e3uo7",
+  "uamw4l0",
+  "ubb0r1g",
+  "uchdb1j",
+  "udmyxph",
+  "uenn1fo",
+  "ufnl57y",
+  "uggoqas",
+  "uhl2zmo",
+  "uibaic5",
+  "ujin2a5",
+  "ukd5135",
+  "ullaekx",
+  "umles5c",
+  "unuefuq",
+  "uofc0dx",
+  "uph53v0",
+  "uqcjie1",
+  "ur2ewoh",
+  "us38tdm",
+  "utlo6tq",
+  "uug0get",
+  "uvec86p",
+  "uwg3u48",
+  "uxer002",
+  "uyk36qf",
+  "uz8riyz",
+  "u10ofyj3",
+  "u11hpbf6",
+  "u127uvl9",
+  "u13pjvg0",
+  "u14lepxl",
+  "u150xnk0",
+  "u16kxahb",
+  "u17v2n1t",
+  "u18obsrc",
+  "u192h3cb",
+  "u1ahpmos",
+  "u1bwaj5m",
+  "u1cdm2c4",
+  "u1dcu8kn",
+  "u1eeef4g",
+  "u1fen7x4",
+  "u1gcp3zu",
+  "u1hv9f5n",
+  "u1ix2vnt",
+  "u1jkmcb8",
+  "u1kz9gnb",
+  "u1l8jpe1",
+  "u1majmn0",
+  "u1n088db",
+  "u1odhul7",
+  "u1pdwxcn",
+  "u1qul7in",
+  "u1ra6rri",
+  "u1su52fj",
+  "u1tm8hwn",
+  "u1uirq5f",
+  "u1vwyt7z",
+  "u1wajkxh",
+  "u1xn3g6k",
+  "u1yg7l9k",
+  "u1zcvsqg",
+  "u207ojbg",
+  "u21gvlpy",
+  "u220dht6",
+  "u23di9qm",
+  "u24omtcf",
+  "u25mzphr",
+  "u26rzk4x",
+  "u278hwbt",
+  "u28bl59h",
+  "u294ljdf",
+  "u2azd71z",
+  "u2bbq9kj",
+  "u2cx01v2",
+  "u2dwyupq",
+  "u2eiuo85",
+  "u2fhy3p8",
+  "u2g7qko5",
+  "u2hd3pyy",
+  "u2i3llq4",
+  "u2jom8gf",
+  "u2klqwx1",
+  "u2lx1kv0",
+  "u2m7ntfm",
+  "u2n1wut0",
+  "u2o88h8r",
+  "u2pcaey5",
+  "u2qyv5hm",
+  "u2rsvq3a",
+  "u2s0yfxz",
+  "u2teegxe",
+  "u2ukn316",
+  "u2vz1498",
+  "u2wjsbas",
+  "u2xbeaud",
+  "u2yw4p8m",
+  "u2zw2hym",
+  "u30wricw",
+  "u319dqry",
+  "u326y3wp",
+  "u33m245k",
+  "u34dnazw",
+  "u35uzw15",
+  "u36anc64",
+  "u37siuyg",
+  "u38dtz7o",
+  "u3989em8",
+  "u3akkqxq",
+  "u3bducs0"
+ ]
+}

@@ -1,0 +1,10 @@
+[package]
+name = "uts-1"   # UTX -1 means a universal tool for the bambulab P3C / H3C
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+qitech_framework = { git = "https://github.com/qitechgmbh/qitech_framework", rev = "047a9cd" }
+qitech_framework_tui = { git = "https://github.com/qitechgmbh/qitech_framework", rev = "047a9cd" }
+serde = { version = "1", features = ["derive"] } 
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
